@@ -1,9 +1,14 @@
 streamlit
-pillow
 langchain
 langchain-community
+langchain-google-genai
 langchain-huggingface
-faiss-cpu
 sentence-transformers
+faiss-cpu
 pypdf
+python-dotenv
+Pillow
+google-generativeai
 torch
+transformers
+huggingface-hub
